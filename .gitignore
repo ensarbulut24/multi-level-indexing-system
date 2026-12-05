@@ -1,0 +1,14 @@
+# Build output
+2023510135
+*.exe
+*.o
+*.out
+
+# Generated at runtime
+records.dat
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
